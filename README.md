@@ -1,6 +1,6 @@
 ## 😄 INTRODUCTION
 
-1. 1400일 동안 꾸준히 성장 중인 백엔드 개발자입니다.
+1. 1400일 동안 꾸준히 성장한 경험이 있는 백엔드 개발자입니다.
 2. 현재에 안주하지 않고 더 나은 방향으로 나아가고자 노력합니다.
 3. 지식을 공유하고 공유 받는 것을 좋아합니다.
 <br>
@@ -33,8 +33,8 @@
 ## 🏃‍♂️ WORK
 |Company|Part|Role|Duration|
 |:---:|:----:|:----:|:----:|
-|카카오페이|마이데이터클랜 자산버티컬서버유닛|백엔드 인턴|2025.04 ~ 2025.10|
-|다빈치||백엔드 인턴|2025.12 ~ 2026.07|
+|카카오페이|마이데이터클랜 자산버티컬서버유닛|백엔드 개발 인턴|2025.04 ~ 2025.10|
+|다빈치|개발팀|백엔드 개발 인턴|2025.12 ~ 2026.07|
 <br>
 </br>
 
@@ -76,7 +76,5 @@
 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=ngchaneok)](https://solved.ac/ngchaneok)
 <br>
 </br>
-
-[![solved.ac stats v2 streak](https://solvedac-readme-stats.vercel.app/api?handle=ngchaneok&v=2&streak=true)](https://github.com/kookjd7759/solvedac-readme-stats)
   
 
